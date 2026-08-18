@@ -1,0 +1,25 @@
+{
+  "name": "scrape-autorouter",
+  "version": "0.1.0",
+  "description": "Route each web scrape to the provider that returns the most information for the price.",
+  "license": "MIT",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "test": "node --import tsx --test test/*.test.ts",
+    "bench": "node --import tsx bench/run.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "web-scraping",
+    "router",
+    "autorouter",
+    "information-yield",
+    "benchmark"
+  ],
+  "devDependencies": {
+    "@types/node": "^22.9.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  }
+}
